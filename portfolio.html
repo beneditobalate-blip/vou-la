@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfólio • Seu Nome</title>
+  <meta name="description" content="Portfólio profissional - BENEDITO" />
+  <link rel="stylesheet" href="Style.css">
+
+</head>
+
+
+
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div style="width: 50px;" class="avatar"><img src="banner.png" alt="Foto de perfil"/></div>
+        <div>
+          <div style="font-weight:700">ITEC</div>
+          <div style="font-size:13px;color:var(--muted)">Desenvolvedor(a) • Designer • Criador(a)</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">Sobre</a>
+        <a href="#projects">Projetos</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="card">
+          <h1>Olá <span style="color:var(--accent)">  </span></h1>
+          <p class="lead">Crio experiências digitais simples, rápidas e bonitas. Trabalho com front‑end, design UI/UX e sites responsivos.</p>
+          <div class="roles">Especialidades: HTML • CSS • JavaScript • React</div>
+          <div class="contact-cta">
+            <a class="btn" href="mailto:seunome@exemplo.com?subject=Olá">Contacte-me</a>
+            <a class="btn ghost" href="#projects">Ver Projetos</a>
+          </div>
+
+          <section id="about" style="margin-top:18px">
+            <h3>Sobre</h3>
+            <p style="color:var(--muted);line-height:1.5">Sou profissional apaixonado por transformar ideias em produtos digitais. Gosto de interfaces limpas, performance e boas práticas de acessibilidade.</p>
+          </section>
+        </div>
+
+        <aside class="profile card">
+          <div style="width: 100px;" class="avatar"><img src="banner.png" alt="Foto de perfil"/></div>
+          <div style="width:100%">
+            <h3 style="margin:0">ITEC</h3>
+            <div style="color:var(--muted);font-size:13px;margin-top:6px">Localidade • Moçambique</div>
+            <div style="margin-top:12px;color:var(--muted);font-size:14px">Disponível para trabalhos freelance e tempo integral.</div>
+            <div style="display:flex;gap:10px;margin-top:12px">
+              <a class="btn ghost" href="https://github.com/" target="_blank">GitHub</a>
+              <a class="btn" href="https://linkedin.com/" target="_blank">LinkedIn</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <section id="projects" class="projects">
+        <h2>Projetos</h2>
+        <div class="grid">
+          <article class="proj">
+            <h3>Horizonte Criativo</h3>
+            <p>Iniciativa focada no desenvolvimento de conteúdos visuais e textuais inspiradores para redes sociais, combinando criatividade, storytelling e design para fortalecer a presença digital.</p>
+            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          </article>
+
+          <article class="proj">
+            <h3>Raízes Digitais</h3>
+            <p>Projeto dedicado à criação de identidade visual e comunicação autêntica, valorizando cultura, história e expressão pessoal para construir conexões profundas com o público.</p>
+            <div class="tags"><span class="tag">React</span><span class="tag">API</span></div>
+          </article>
+
+          <article class="proj">
+            <h3>Essência Moderna</h3>
+            <p>Voltado para modernizar e organizar ambientes digitais, destacando simplicidade, elegância e funcionalidade na apresentação de trabalhos ou serviços.</p>
+            <div class="tags"><span class="tag">UX</span><span class="tag">Performance</span></div>
+          </article>
+
+         
+      <section id="contact" style="margin-top:28px" class="card">
+        <h2>Contacto</h2>
+        <p style="color:var(--muted)">Prefere enviar mensagem? Use o email abaixo ou envie uma mensagem rápida.</p>
+        <form action="mailto:seunome@exemplo.com" method="post" enctype="text/plain" style="display:flex;flex-direction:column;gap:10px;margin-top:10px">
+          <input placeholder="Nome" name="Nome" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit" />
+          <input placeholder="Email" name="Email" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit" />
+          <textarea placeholder="Mensagem" name="Mensagem" rows="4" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit"></textarea>
+          <button class="btn" type="submit">Enviar</button>
+        </form>
+      </section>
+
+    </main>
+
+    <footer>
+      © <span id="year"></span> ITEC — Criando coisas bonitas e úteis.
+    </footer>
+  </div>
+
+  <script>
+    // atualiza o ano no rodapé
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
